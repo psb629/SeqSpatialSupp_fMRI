@@ -1,6 +1,7 @@
 # SeqSpatialSupp_fMRI
 
 ## 1. Preprocessing
+reference: [https://diedrichsenlab.github.io/guides/08_preprocess_fMRI.html](https://diedrichsenlab.github.io/guides/08_preprocess_fMRI.html)
 
 ### 1-0. Behavioural Data
 Create a 'behav_info.tsv' file containing the necessary information for the GLM in each subject's raw directory.
@@ -48,10 +49,6 @@ iii) Automatic run (post)
 sss_imana('PREP:FUNC-post','sn',<subject number>)
 ```
 
-#### 1-2-i. field map (optional)
-
-#### 1-2-ii. EPI
-
 ---
 
 ## 2. GLM 
@@ -98,11 +95,11 @@ ii-2) duration: 2s
  | Seq-Rep$_{c}$ | $S_{c}$| $(s,\neg c)$ | $(s,c)$ |
  | Non-Rep$_{c}$ | $N_{c}$| $(\neg s,\neg c)$ | $(s,c)$ |
 
-within Cue RS effect (=$B_{c} - S_{c}$): seq가 반복되는 맥락에서의 cue 반복 효과의 단순효과
+WITHIN (for Cue) repetition effect (for Sequence) (=$B_{c} - S_{c}$): seq가 반복되는 맥락에서의 cue 반복 효과의 단순효과
 - seq 반복 여부를 고정한 상태에서, cue가 반복되었을 때 추가로 생기는 RS(반복 억제) 크기를 추정한다.
 - 해석은 “이미 같은 seq를 수행 중일 때 cue가 같으면 얼마나 더 억제되는가?”에 해당한다.
 
-across Cue RS effect (=$C_{c} - N_{c}$): seq가 반복되지 않는 맥락에서의 cue 반복 효과의 단순효과
+BETWEEN (for Cue) repetition effect (for Sequence) (=$C_{c} - N_{c}$): seq가 반복되지 않는 맥락에서의 cue 반복 효과의 단순효과
 - seq 비반복을 고정한 상태에서, cue 반복의 RS 크기를 추정한다.
 - 해석은 “seq가 바뀔 때라도 cue가 같으면 얼마나 억제되는가?”에 해당한다.
 
@@ -129,26 +126,4 @@ RS effect 의 양(+)의 값과 음(-)의 값: RS effect 는 곧 어떤 자극에
 |(2,1)|     |     |     |     |     |  B  | N25 | C26 |
 |(3,0)|     |     |     |     |     |     |  B  | S27 |
 |(3,1)|     |     |     |     |     |     |     |  B  |
-
-#### iii) GLM = 3: GLM1 + Preparation
-iii-1) onset: trial onset
-
-iii-2) duration: 0.1s
-
-- 1: (0,0)
-- 2: (0,1)
-- 3: (1,0)
-- 4: (1,1)
-- 5: (2,0)
-- 6: (2,1)
-- 7: (3,0)
-- 8: (3,1)
-- 1+8: p(0,0)
-- 2+8: p(0,1)
-- 3+8: p(1,0)
-- 4+8: p(1,1)
-- 5+8: p(2,0)
-- 6+8: p(2,1)
-- 7+8: p(3,0)
-- 8+8: p(3,1)
 
