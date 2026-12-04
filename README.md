@@ -69,7 +69,7 @@ Index (s,c)
 	- c=0: Letter
 	- c=1: Spatial
 
-#### i) GLM = 1: Trial State (s,c)
+#### i) GLM = 1: Trial Type (s,c)
 i-1) onset: trial onset + prep (1s)
 
 i-2) duration: 2s
@@ -95,11 +95,11 @@ ii-2) duration: 2s
  | Seq-Rep$_{c}$ | $S_{c}$| $(s,\neg c)$ | $(s,c)$ |
  | Non-Rep$_{c}$ | $N_{c}$| $(\neg s,\neg c)$ | $(s,c)$ |
 
-WITHIN (for Cue) repetition effect (for Sequence) ( $=B_{c}-S_{c}$ ): seq가 반복되는 맥락에서의 cue 반복 효과의 단순효과
+WITHIN (for Cue) repetition effect (for Sequence) (= $B_{c}-S_{c}$ ): seq가 반복되는 맥락에서의 cue 반복 효과의 단순효과
 - seq 반복 여부를 고정한 상태에서, cue가 반복되었을 때 추가로 생기는 RS(반복 억제) 크기를 추정한다.
 - 해석은 “이미 같은 seq를 수행 중일 때 cue가 같으면 얼마나 더 억제되는가?”에 해당한다.
 
-BETWEEN (for Cue) repetition effect (for Sequence) ( $=C_{c}-N_{c}$ ): seq가 반복되지 않는 맥락에서의 cue 반복 효과의 단순효과
+BETWEEN (for Cue) repetition effect (for Sequence) (= $C_{c}-N_{c}$ ): seq가 반복되지 않는 맥락에서의 cue 반복 효과의 단순효과
 - seq 비반복을 고정한 상태에서, cue 반복의 RS 크기를 추정한다.
 - 해석은 “seq가 바뀔 때라도 cue가 같으면 얼마나 억제되는가?”에 해당한다.
 
