@@ -8,6 +8,11 @@
 conda env create -f SSS.yml -n <myenv>
 ```
 
+## Automatically install the necessary Git tools
+```
+./clone_repos.sh
+```
+
 ## 1. Preprocessing
 reference: [https://diedrichsenlab.github.io/guides/08_preprocess_fMRI.html](https://diedrichsenlab.github.io/guides/08_preprocess_fMRI.html)
 
