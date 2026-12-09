@@ -1,7 +1,12 @@
 # SeqSpatialSupp_fMRI
 
-## 0. Experiment Code
+## Experiment Code
 [https://github.com/DiedrichsenLab/robotcode/tree/main/projects/SeqSpatialLetter](https://github.com/DiedrichsenLab/robotcode/tree/main/projects/SeqSpatialLetter)
+
+## Create the `conda env`
+```
+conda env create -f SSS.yml -n <myenv>
+```
 
 ## 1. Preprocessing
 reference: [https://diedrichsenlab.github.io/guides/08_preprocess_fMRI.html](https://diedrichsenlab.github.io/guides/08_preprocess_fMRI.html)
