@@ -28,7 +28,8 @@ def get_dir_root():
 	if system_name == "Linux":
 	    dir_root = join('/mnt/f/SeqSpatialSupp_fMRI')
 	elif system_name == "Darwin":
-		dir_root = join('/Volumes/Diedrichsen_data$/data/SeqSpatialSupp_fMRI')
+ #		dir_root = join('/Volumes/Diedrichsen_data$/data/SeqSpatialSupp_fMRI')
+		dir_root = join('/Volumes/T7-SSD/SeqSpatialSupp_fMRI')
 	elif system_name == "Windows":
 		dir_root = join('F:/SeqSpatialSupp_fMRI')
 
